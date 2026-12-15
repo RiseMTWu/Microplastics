@@ -1,0 +1,151 @@
+product_id,resin,production_loss_rate,manufacturing_loss_rate,application,filter_id,price
+PE_1,PE,0.00075,0.000525,Packaging,filter_001,10193.3333333333
+PE_2,PE,0.00075,0.000525,Packaging,filter_002,10193.3333333333
+PE_3,PE,0.00075,0.000525,Packaging,filter_002,10193.3333333333
+PE_4,PE,0.00075,0.000525,Packaging,filter_003,10193.3333333333
+PE_5,PE,0.00075,0.000525,Other,filter_004,10193.3333333333
+PE_6,PE,0.00075,0.000525,Other,filter_004,10193.3333333333
+PE_7,PE,0.00075,0.000525,Other,filter_005,10193.3333333333
+PE_8,PE,0.00075,0.000525,Building and construction,filter_006,10193.3333333333
+PE_9,PE,0.00075,0.000525,Packaging,filter_007,10193.3333333333
+PE_10,PE,0.00075,0.000525,Transportation,filter_008,10193.3333333333
+PE_11,PE,0.00075,0.000525,Electrical/electronic,filter_009,10193.3333333333
+PE_12,PE,0.00075,0.000525,Electrical/electronic,filter_010,10193.3333333333
+PE_13,PE,0.00075,0.000525,Consumer & institutional products,filter_011,10193.3333333333
+PE_14,PE,0.00075,0.000525,Consumer & institutional products,filter_012,10193.3333333333
+PE_15,PE,0.00075,0.000525,Packaging,filter_013,10193.3333333333
+PE_16,PE,0.00075,0.000525,Consumer & institutional products,filter_014,10193.3333333333
+PE_17,PE,0.00075,0.000525,Electrical/electronic,filter_015,10193.3333333333
+PE_18,PE,0.00075,0.000525,Packaging,filter_016,10193.3333333333
+PE_19,PE,0.00075,0.000525,Packaging,filter_017,10193.3333333333
+PE_20,PE,0.00075,0.000525,Packaging,filter_018,10193.3333333333
+PE_21,PE,0.00075,0.000525,Transportation,filter_019,10193.3333333333
+PE_22,PE,0.00075,0.000525,Transportation,filter_020,10193.3333333333
+PE_23,PE,0.00075,0.000525,Packaging,filter_021,10193.3333333333
+PE_24,PE,0.00075,0.000525,Consumer & institutional products,filter_021,10193.3333333333
+PE_25,PE,0.00075,0.000525,Consumer & institutional products,filter_021,10193.3333333333
+PE_26,PE,0.00075,0.000525,Industrial machinery,filter_022,10193.3333333333
+PE_27,PE,0.00075,0.000525,Transportation,filter_023,10193.3333333333
+PE_28,PE,0.00075,0.000525,Electrical/electronic,filter_024,10193.3333333333
+PE_29,PE,0.00075,0.000525,Other,filter_005,10193.3333333333
+PET_30,PET,0.00075,0.000525,Packaging,filter_025,9491.66666666667
+PET_31,PET,0.00075,0.000525,Packaging,filter_025,9491.66666666667
+PET_32,PET,0.00075,0.000525,Other,filter_026,9491.66666666667
+PET_33,PET,0.00075,0.000525,Packaging,filter_027,9491.66666666667
+PET_34,PET,0.00075,0.000525,Electrical/electronic,filter_028,9491.66666666667
+PET_35,PET,0.00075,0.000525,Consumer & institutional products,filter_029,9491.66666666667
+PET_36,PET,0.00075,0.000525,Packaging,filter_030,9491.66666666667
+PET_37,PET,0.00075,0.000525,Electrical/electronic,filter_031,9491.66666666667
+PET_38,PET,0.00075,0.000525,Electrical/electronic,filter_032,9491.66666666667
+PET_39,PET,0.00075,0.000525,Electrical/electronic,filter_033,9491.66666666667
+PET_40,PET,0.00075,0.000525,Electrical/electronic,filter_034,9491.66666666667
+PET_41,PET,0.00075,0.000525,Other,filter_035,9491.66666666667
+PET_42,PET,0.00075,0.000525,Industrial machinery,filter_036,9491.66666666667
+PP_43,PP,0.00075,0.000525,Packaging,filter_007,9693.0
+PP_44,PP,0.00075,0.000525,Transportation,filter_008,9693.0
+PP_45,PP,0.00075,0.000525,Electrical/electronic,filter_009,9693.0
+PP_46,PP,0.00075,0.000525,Electrical/electronic,filter_010,9693.0
+PP_47,PP,0.00075,0.000525,Consumer & institutional products,filter_011,9693.0
+PP_48,PP,0.00075,0.000525,Consumer & institutional products,filter_012,9693.0
+PP_49,PP,0.00075,0.000525,Packaging,filter_013,9693.0
+PP_50,PP,0.00075,0.000525,Consumer & institutional products,filter_014,9693.0
+PP_51,PP,0.00075,0.000525,Electrical/electronic,filter_015,9693.0
+PP_52,PP,0.00075,0.000525,Packaging,filter_001,9693.0
+PP_53,PP,0.00075,0.000525,Packaging,filter_002,9693.0
+PP_54,PP,0.00075,0.000525,Packaging,filter_002,9693.0
+PP_55,PP,0.00075,0.000525,Packaging,filter_003,9693.0
+PP_56,PP,0.00075,0.000525,Other,filter_004,9693.0
+PP_57,PP,0.00075,0.000525,Other,filter_037,9693.0
+PP_58,PP,0.00075,0.000525,Building and construction,filter_006,9693.0
+PP_59,PP,0.00075,0.000525,Other,filter_037,9693.0
+PVC_60,PVC,0.00075,0.000525,Building and construction,filter_006,7442.33333333333
+PVC_61,PVC,0.00075,0.000525,Building and construction,filter_038,7442.33333333333
+PVC_62,PVC,0.00075,0.000525,Other,filter_004,7442.33333333333
+PVC_63,PVC,0.00075,0.000525,Packaging,filter_001,7442.33333333333
+PVC_64,PVC,0.00075,0.000525,Packaging,filter_002,7442.33333333333
+PVC_65,PVC,0.00075,0.000525,Packaging,filter_002,7442.33333333333
+PVC_66,PVC,0.00075,0.000525,Packaging,filter_003,7442.33333333333
+PVC_67,PVC,0.00075,0.000525,Other,filter_039,7442.33333333333
+PVC_68,PVC,0.00075,0.000525,Electrical/electronic,filter_024,7442.33333333333
+PVC_69,PVC,0.00075,0.000525,Building and construction,filter_040,7442.33333333333
+PVC_70,PVC,0.00075,0.000525,Other,filter_041,7442.33333333333
+PVC_71,PVC,0.00075,0.000525,Building and construction,filter_042,7442.33333333333
+PVC_72,PVC,0.00075,0.000525,Building and construction,filter_042,7442.33333333333
+PVC_73,PVC,0.00075,0.000525,Consumer & institutional products,filter_043,7442.33333333333
+PVC_74,PVC,0.00075,0.000525,Building and construction,filter_042,7442.33333333333
+PVC_75,PVC,0.00075,0.000525,Transportation,filter_044,7442.33333333333
+PVC_76,PVC,0.00075,0.000525,Other,filter_045,7442.33333333333
+PVC_77,PVC,0.00075,0.000525,Consumer & institutional products,filter_046,7442.33333333333
+PVC_78,PVC,0.00075,0.000525,Textiles,filter_047,7442.33333333333
+PVC_79,PVC,0.00075,0.000525,Other,filter_039,7442.33333333333
+PET_80,PET,0.00075,0.000525,Textiles,filter_048,9491.66666666667
+PP_81,PP,0.00075,0.000525,Textiles,filter_048,9693.0
+r-PE_82,r-PE,0.00075,0.000525,Packaging,filter_001,8187.0
+r-PE_83,r-PE,0.00075,0.000525,Packaging,filter_002,8187.0
+r-PE_84,r-PE,0.00075,0.000525,Packaging,filter_003,8187.0
+r-PE_85,r-PE,0.00075,0.000525,Other,filter_004,8187.0
+r-PE_86,r-PE,0.00075,0.000525,Other,filter_004,8187.0
+r-PE_87,r-PE,0.00075,0.000525,Other,filter_005,8187.0
+r-PE_88,r-PE,0.00075,0.000525,Building and construction,filter_006,8187.0
+r-PE_89,r-PE,0.00075,0.000525,Packaging,filter_007,8187.0
+r-PE_90,r-PE,0.00075,0.000525,Transportation,filter_008,8187.0
+r-PE_91,r-PE,0.00075,0.000525,Electrical/electronic,filter_009,8187.0
+r-PE_92,r-PE,0.00075,0.000525,Electrical/electronic,filter_010,8187.0
+r-PE_93,r-PE,0.00075,0.000525,Consumer & institutional products,filter_011,8187.0
+r-PE_94,r-PE,0.00075,0.000525,Consumer & institutional products,filter_012,8187.0
+r-PE_95,r-PE,0.00075,0.000525,Packaging,filter_013,8187.0
+r-PE_96,r-PE,0.00075,0.000525,Consumer & institutional products,filter_014,8187.0
+r-PE_97,r-PE,0.00075,0.000525,Electrical/electronic,filter_015,8187.0
+r-PE_98,r-PE,0.00075,0.000525,Packaging,filter_016,8187.0
+r-PE_99,r-PE,0.00075,0.000525,Packaging,filter_017,8187.0
+r-PE_100,r-PE,0.00075,0.000525,Packaging,filter_018,8187.0
+r-PE_101,r-PE,0.00075,0.000525,Transportation,filter_019,8187.0
+r-PE_102,r-PE,0.00075,0.000525,Transportation,filter_020,8187.0
+r-PE_103,r-PE,0.00075,0.000525,Packaging,filter_021,8187.0
+r-PE_104,r-PE,0.00075,0.000525,Consumer & institutional products,filter_021,8187.0
+r-PE_105,r-PE,0.00075,0.000525,Consumer & institutional products,filter_021,8187.0
+r-PE_106,r-PE,0.00075,0.000525,Industrial machinery,filter_022,8187.0
+r-PE_107,r-PE,0.00075,0.000525,Transportation,filter_023,8187.0
+r-PE_108,r-PE,0.00075,0.000525,Electrical/electronic,filter_024,8187.0
+r-PE_109,r-PE,0.00075,0.000525,Other,filter_024,8187.0
+r-PE_110,r-PE,0.00075,0.000525,Other,filter_005,8187.0
+r-PET_111,r-PET,0.00075,0.000525,Packaging,filter_025,7444.0
+r-PET_112,r-PET,0.00075,0.000525,Building and construction,filter_040,7444.0
+r-PET_113,r-PET,0.00075,0.000525,Industrial machinery,filter_036,7444.0
+r-PET_114,r-PET,0.00075,0.000525,Building and construction,filter_040,7444.0
+r-PP_115,r-PP,0.00075,0.000525,Packaging,filter_007,7650.0
+r-PP_116,r-PP,0.00075,0.000525,Transportation,filter_008,7650.0
+r-PP_117,r-PP,0.00075,0.000525,Electrical/electronic,filter_009,7650.0
+r-PP_118,r-PP,0.00075,0.000525,Electrical/electronic,filter_010,7650.0
+r-PP_119,r-PP,0.00075,0.000525,Consumer & institutional products,filter_011,7650.0
+r-PP_120,r-PP,0.00075,0.000525,Consumer & institutional products,filter_012,7650.0
+r-PP_121,r-PP,0.00075,0.000525,Packaging,filter_013,7650.0
+r-PP_122,r-PP,0.00075,0.000525,Consumer & institutional products,filter_014,7650.0
+r-PP_123,r-PP,0.00075,0.000525,Electrical/electronic,filter_015,7650.0
+r-PP_124,r-PP,0.00075,0.000525,Packaging,filter_001,7650.0
+r-PP_125,r-PP,0.00075,0.000525,Packaging,filter_002,7650.0
+r-PP_126,r-PP,0.00075,0.000525,Packaging,filter_003,7650.0
+r-PP_127,r-PP,0.00075,0.000525,Other,filter_004,7650.0
+r-PP_128,r-PP,0.00075,0.000525,Other,filter_037,7650.0
+r-PP_129,r-PP,0.00075,0.000525,Building and construction,filter_006,7650.0
+r-PP_130,r-PP,0.00075,0.000525,Other,filter_037,7650.0
+r-PVC_131,r-PVC,0.00075,0.000525,Building and construction,filter_006,4782.0
+r-PVC_132,r-PVC,0.00075,0.000525,Building and construction,filter_038,4782.0
+r-PVC_133,r-PVC,0.00075,0.000525,Other,filter_004,4782.0
+r-PVC_134,r-PVC,0.00075,0.000525,Packaging,filter_002,4782.0
+r-PVC_135,r-PVC,0.00075,0.000525,Packaging,filter_003,4782.0
+r-PVC_136,r-PVC,0.00075,0.000525,Other,filter_039,4782.0
+r-PVC_137,r-PVC,0.00075,0.000525,Electrical/electronic,filter_024,4782.0
+r-PVC_138,r-PVC,0.00075,0.000525,Building and construction,filter_040,4782.0
+r-PVC_139,r-PVC,0.00075,0.000525,Other,filter_041,4782.0
+r-PVC_140,r-PVC,0.00075,0.000525,Building and construction,filter_042,4782.0
+r-PVC_141,r-PVC,0.00075,0.000525,Building and construction,filter_042,4782.0
+r-PVC_142,r-PVC,0.00075,0.000525,Consumer & institutional products,filter_043,4782.0
+r-PVC_143,r-PVC,0.00075,0.000525,Building and construction,filter_042,4782.0
+r-PVC_144,r-PVC,0.00075,0.000525,Transportation,filter_044,4782.0
+r-PVC_145,r-PVC,0.00075,0.000525,Other,filter_045,4782.0
+r-PVC_146,r-PVC,0.00075,0.000525,Consumer & institutional products,filter_046,4782.0
+r-PVC_147,r-PVC,0.00075,0.000525,Textiles,filter_047,4782.0
+r-PVC_148,r-PVC,0.00075,0.000525,Consumer & institutional products,filter_047,4782.0
+r-PVC_149,r-PVC,0.00075,0.000525,Other,filter_039,4782.0
+r-PET_150,r-PET,0.00075,0.000525,Textiles,filter_048,7444.0
